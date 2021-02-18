@@ -1,6 +1,6 @@
 ## 首页
 
-* [首页](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [首页](https://github.com/cheyoudaren/global-open-server/wiki/%E9%A6%96%E9%A1%B5)
     
 ## 通讯和加密方法
 * [通讯和加密方法](http://onevcat.github.io/Kingfisher/)
