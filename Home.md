@@ -87,5 +87,4 @@
 * [净水机1代TDS上报](https://github.com/cheyoudaren/global-open-server/wiki/%E5%9B%9E%E8%B0%83-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3TDS%E4%B8%8A%E6%8A%A5)
 
 ## 主动操作事件
-* [概述 -- 未完成]()
 * [接口访问参数](https://github.com/cheyoudaren/global-open-server/wiki/%E6%8E%A5%E5%8F%A3%E8%AE%BF%E9%97%AE%E5%8F%82%E6%95%B0)
