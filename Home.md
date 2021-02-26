@@ -49,7 +49,7 @@
 * [继续](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E7%BB%A7%E7%BB%AD)
 * [复位](https://github.com/cheyoudaren/global-open-server/wiki/%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3-%E5%A4%8D%E4%BD%8D)
 
-## 小神龙一代洗车机
+## 小神龙二代洗车机
 
 * [开始洗车](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B0%8F%E7%A5%9E%E9%BE%991%E4%BB%A3-%E5%BC%80%E5%A7%8B%E6%B4%97%E8%BD%A6)
 
