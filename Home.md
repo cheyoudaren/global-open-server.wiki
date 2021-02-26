@@ -51,7 +51,7 @@
 
 ## 小神龙二代洗车机
 
-* [开始洗车](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B0%8F%E7%A5%9E%E9%BE%991%E4%BB%A3-%E5%BC%80%E5%A7%8B%E6%B4%97%E8%BD%A6)
+* [开始洗车](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B0%8F%E7%A5%9E%E9%BE%992%E4%BB%A3-%E5%BC%80%E5%A7%8B%E6%B4%97%E8%BD%A6)
 
 ## 净水机一代
 
