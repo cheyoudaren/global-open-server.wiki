@@ -64,7 +64,7 @@
 
 * [往复式1代3代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%BE%80%E5%A4%8D%E5%BC%8F1%E4%BB%A33%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [往复式2代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%BE%80%E5%A4%8D%E5%BC%8F2%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
-* [小神龙1代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%B0%8F%E7%A5%9E%E9%BE%991%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
+* [小神龙2代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%B0%8F%E7%A5%9E%E9%BE%992%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [隧道式1代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E9%9A%A7%E9%81%93%E5%BC%8F1%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [净水机1代工作流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
 * [净水机1代刷卡流程](https://github.com/cheyoudaren/global-open-server/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-%E5%87%80%E6%B0%B4%E6%9C%BA1%E4%BB%A3%E5%88%B7%E5%8D%A1%E6%B5%81%E7%A8%8B)
