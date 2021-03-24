@@ -1,27 +1,27 @@
-#### 请求方式：
+#### Request mode:
 
 - POST
 
-#### 请求头：
+#### Request header:
 
-|参数名|是否必须|类型|说明|
+|Parameter name|Required|Type|Illustration|
 |:----    |:---|:----- |-----   |
-|Content-Type |是  |string |请求类型： application/json   |
-|sign |是  |string | 请求内容签名    |
+|Content-Type |Yes  |string |Request type： application/json   |
+|sign |Yes  |string | Request content signature    |
 
 
-#### 签名规则:
-- HTTP请求头中的sign字段生成规则：
+#### Signature rules:
+- Generation rule of sign field in HTTP request header:
 ```
-openId为加密内容，secret前13个字节和时间戳(毫秒)后三位拼接为加密密钥(总共有十六位)，加密方法为AES加密方法。
+Openid is the encrypted content,The first 13 bytes of the secret and the last three bits of the time stamp (MS) are spliced into the encryption key (16 bits in total),The encryption method is AES.
 ```
 
-|参数名|类型|说明|
+|Parameter name|Type|Illustration|
 |:-----  |:-----|-----                           |
-|openId |String   |开放平台分配的通讯ID,在商户后台中查看  |
-|secret |String   |开放平台分配的通讯密钥,在商户后台中查看或重置<br /> 如果丢失或泄露,请及时在商户后台中重置此密钥 |
+|openId |String   |The communication ID assigned by the open platform can be viewed in the merchant's background.  |
+|secret |String   |The communication key distributed by the open platform can be viewed or reset in the merchant's background.If lost or leaked, please reset the key in the merchant's background in time. |
 
-- 加密方法Demo(Java):
+- Encryption method demo(Java):
 
 ```java
 
@@ -59,11 +59,11 @@ public class Sign {
 }
 
 ```
-- 加密测试：
+- Encryption test：
 
-如果OpenID为aaaaaaaaaaaaaaaa，Secret为bbbbbbbbbbbbbbbb，时间戳为1613633983928，
-拼接出的加密密钥为bbbbbbbbbbbbb928
-则加密后的sign为:
+If openid is aaaaaaaaaaaaaaaa，secret is bbbbbbbbbbbbbbbb，time stamp is 1613633983928，
+and the splicing encryption key is bbbbbbbbbbbbb928
+the sign after encryption is:
 ```
 036ytW2zWyI0V6JqEhCDrrH9YiW31PkQLodR694kwTs=
 ```
