@@ -81,9 +81,7 @@
 |address |String   |Device address|
 |lng|double   |Longitude of location|
 |lat|double   |Latitude of location|
-|errorStatus |String   |Error status, enumeration and fields are shown in the following table.
-If the device has reported an error and has not handled it, the device is in the error state.
-A device with an error status does not mean that the device is not working.|
+|errorStatus |String   |Error status, enumeration and fields are shown in the following table.If the device has reported an error and has not handled it, the device is in the error state.A device with an error status does not mean that the device is not working.|
 |isOnline|String   |Online status, 1 for online, 0 for offline.|
 |iotType|String   |See the following table for device type, enumeration and fields.|
 
