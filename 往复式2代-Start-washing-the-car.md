@@ -1,23 +1,22 @@
-#### 简要描述：
+#### Brief description:
 
-- 调取本接口前需先检查停车状态 只有车辆停放就绪后才可开始洗车
+- Check the parking status before calling this interface. Only when the vehicle is ready to park can the car be washed.
 
 
-
-#### 请求URL:
+#### Request URL:
 
 - https://SERVER_URL/api/open/v1/rt2/start
 
-#### 请求参数:
+#### Request parameters:
 
-|参数名|是否必须|类型|说明|
+|Parameter name|Required|Type|Illustration|
 |:----    |:---|:----- |-----   |
-|openId |是  |String |OpenID   |
-|time|是  |long |时间戳   |
-|iotId |是  |long | 设备ID    |
-|mark|是  |int| 方案标记 目前支持1，2，3    |
-|orderId |是  |String | 您系统中的订单号,确保唯一性    |
-|obstacleMark |否  |String | 车辆障碍物标记：<br/>三位0或1标识字符串，1代表有障碍物，0代表无障碍物，第一位 前保险杠<br/>第二位 车顶行李架<br/>第三位 车后备胎架<br/>例如："100"代表保险杠有障碍物、"110"代表保险杠和车顶有障碍物、"000"代表无障碍    |
+|openId |Yes  |String |OpenID   |
+|time|Yes  |long |Time stamp   |
+|iotId |Yes  |long | Machine ID    |
+|mark|Yes  |int| Scheme mark,Currently support 1,2,3    |
+|orderId |Yes  |String | The order number in your system must be unique.    |
+|obstacleMark |No  |String | 车辆障碍物标记：<br/>三位0或1标识字符串，1代表有障碍物，0代表无障碍物，第一位 前保险杠<br/>第二位 车顶行李架<br/>第三位 车后备胎架<br/>例如："100"代表保险杠有障碍物、"110"代表保险杠和车顶有障碍物、"000"代表无障碍    |
 
 #### 请求示例:
 
