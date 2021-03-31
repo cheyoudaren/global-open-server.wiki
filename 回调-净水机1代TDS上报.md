@@ -1,11 +1,11 @@
-- 设备上报水质时会触发此回调
+- This callback is triggered when the device reports water quality.
 
-## 请求参数:
+## Request parameters:
 
-|参数名|类型|说明|
+|Parameter name|Type|Illustration|
 |:----    |:----- |-----   |
-|callTime   |long |发送回调的时间戳   |
-|callbackType   |String |回调类型   |
-|iotId |long|设备ID   |
-|sourceTds|int|源水TDS  |
-|cleanTds|int|净水TDS|
+|callTime   |long |The time stamp for sending the callback.   |
+|callbackType   |String |Callback type   |
+|iotId |long|Machine ID   |
+|sourceTds|int|Source water TDS  |
+|cleanTds|int|Purified water TDS|
