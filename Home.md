@@ -66,7 +66,6 @@
 * [下发洗车方案并锁定机器](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E4%B8%8B%E5%8F%91%E6%B4%97%E8%BD%A6%E6%96%B9%E6%A1%88%E5%B9%B6%E9%94%81%E5%AE%9A%E6%9C%BA%E5%99%A8)
 * [启动已锁定的机器](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E5%90%AF%E5%8A%A8%E5%B7%B2%E9%94%81%E5%AE%9A%E7%9A%84%E6%9C%BA%E5%99%A8)
 * [下发洗车方案并启动机器](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E4%B8%8B%E5%8F%91%E6%B4%97%E8%BD%A6%E6%96%B9%E6%A1%88%E5%B9%B6%E5%90%AF%E5%8A%A8%E6%9C%BA%E5%99%A8)
-* [清除锁定](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E6%B8%85%E9%99%A4%E9%94%81%E5%AE%9A)
 * [暂停](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E6%9A%82%E5%81%9C)
 * [继续](https://github.com/cheyoudaren/global-open-server/wiki/%E6%97%A0%E6%8E%A5%E8%A7%A61%E4%BB%A3-%E7%BB%A7%E7%BB%AD)
 
